@@ -77,7 +77,7 @@
    "console": "Dreamcast",
    "icon": "122047.png",
    "id": 3399,
-   "last_played": 1791009063,
+   "last_played": 1793399999,
    "mastered": false,
    "percent": 6.0,
    "played": true,
@@ -161,7 +161,7 @@
    "console": "SNES/Super Famicom",
    "icon": "074336.png",
    "id": 259,
-   "last_played": 1788540465,
+   "last_played": 1791072026,
    "mastered": false,
    "percent": 4.8,
    "played": true,
@@ -203,15 +203,15 @@
    "console": "Game Boy Advance",
    "icon": "093574.png",
    "id": 534,
-   "last_played": 1788799922,
+   "last_played": 1793400686,
    "mastered": false,
-   "percent": 20.0,
+   "percent": 21.8,
    "played": true,
-   "points": 44,
+   "points": 49,
    "points_total": 766,
    "title": "Metroid: Zero Mission",
    "total": 55,
-   "unlocked": 11
+   "unlocked": 12
   },
   {
    "console": "SNES/Super Famicom",
@@ -284,9 +284,18 @@
    "unlocked": 0
   }
  ],
- "generated_at": 1791009600,
+ "generated_at": 1793400733,
  "include": "played",
  "recent": [
+  {
+   "badge": "255220.png",
+   "description": "Obtain the second Unknown Item",
+   "game_id": 534,
+   "game_title": "Metroid: Zero Mission",
+   "points": 5,
+   "title": "Can I At Least Get A Hint?",
+   "unlocked_at": 1793400723
+  },
   {
    "badge": "216879.png",
    "description": "Earn the D license or higher in Arcade mode with Arcade rules only. (All time and traffic options set to default or higher)",
@@ -662,14 +671,14 @@
  "stats": {
   "achievements_total_library": 381441,
   "achievements_total_played": 1835,
-  "achievements_unlocked": 41,
+  "achievements_unlocked": 42,
   "games_in_library": 7141,
   "games_mastered": 0,
   "games_played": 20,
   "games_with_achievements": 20,
   "games_with_unlocks": 10,
-  "percent_played": 2.2,
-  "points_total": 153
+  "percent_played": 2.3,
+  "points_total": 158
  },
  "warning_unlocks_ignored": 0
 }
