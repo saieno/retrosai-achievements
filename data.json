@@ -77,15 +77,15 @@
    "console": "Console 40",
    "icon": "122047.png",
    "id": 3399,
-   "last_played": 1793399999,
+   "last_played": 1797923964,
    "mastered": false,
-   "percent": 0.0,
+   "percent": 3.6,
    "played": true,
-   "points": 0,
+   "points": 11,
    "points_total": 1095,
    "title": "Crazy Taxi",
    "total": 83,
-   "unlocked": 0
+   "unlocked": 3
   },
   {
    "console": "Console 40",
@@ -121,13 +121,13 @@
    "id": 18157,
    "last_played": 1786995545,
    "mastered": false,
-   "percent": 1.9,
+   "percent": 0.0,
    "played": true,
-   "points": 11,
+   "points": 0,
    "points_total": 3305,
    "title": "DJ Max Fever",
    "total": 468,
-   "unlocked": 9
+   "unlocked": 0
   },
   {
    "console": "Console 2",
@@ -163,13 +163,13 @@
    "id": 259,
    "last_played": 1791072026,
    "mastered": false,
-   "percent": 4.8,
+   "percent": 0.0,
    "played": true,
-   "points": 10,
+   "points": 0,
    "points_total": 240,
    "title": "Final Fantasy II",
    "total": 21,
-   "unlocked": 1
+   "unlocked": 0
   },
   {
    "console": "Console 19",
@@ -205,13 +205,13 @@
    "id": 534,
    "last_played": 1793400806,
    "mastered": false,
-   "percent": 21.8,
+   "percent": 0.0,
    "played": true,
-   "points": 49,
+   "points": 0,
    "points_total": 766,
    "title": "Metroid: Zero Mission",
    "total": 55,
-   "unlocked": 12
+   "unlocked": 0
   },
   {
    "console": "Console 3",
@@ -284,35 +284,35 @@
    "unlocked": 0
   }
  ],
- "generated_at": 1797923615,
+ "generated_at": 1797924242,
  "include": "played",
  "recent": [
   {
-   "badge": "255220.png",
-   "description": "Obtain the second Unknown Item",
-   "game_id": 534,
-   "game_title": "Metroid: Zero Mission",
+   "badge": "217680.png",
+   "description": "Achieve a combo chain of 13 in Arcade mode. (All time and traffic options set to default or higher)",
+   "game_id": 3399,
+   "game_title": "Crazy Taxi",
    "points": 5,
-   "title": "Can I At Least Get A Hint?",
-   "unlocked_at": 1793400723
+   "title": "Combo Intermediate - Arcade",
+   "unlocked_at": 1797923919
   },
   {
-   "badge": "255219.png",
-   "description": "Download the map data for Kraid's Lair",
-   "game_id": 534,
-   "game_title": "Metroid: Zero Mission",
-   "points": 2,
-   "title": "Kraid's Lair Scanned",
-   "unlocked_at": 1788799571
+   "badge": "217676.png",
+   "description": "Achieve a combo chain of 8 in Arcade mode. (All time and traffic options set to default or higher)",
+   "game_id": 3399,
+   "game_title": "Crazy Taxi",
+   "points": 5,
+   "title": "Combo Beginner - Arcade",
+   "unlocked_at": 1797923910
   },
   {
-   "badge": "145401.png",
-   "description": "Deliver the package to the Village of Mist",
-   "game_id": 259,
-   "game_title": "Final Fantasy II",
-   "points": 10,
-   "title": "Unexpected Consequences",
-   "unlocked_at": 1788540092
+   "badge": "216693.png",
+   "description": "Deliver your first passenger in Arcade mode.",
+   "game_id": 3399,
+   "game_title": "Crazy Taxi",
+   "points": 1,
+   "title": "First Passenger - Arcade",
+   "unlocked_at": 1797923888
   },
   {
    "badge": "694460.png",
@@ -331,177 +331,6 @@
    "points": 2,
    "title": "Journey Has Started",
    "unlocked_at": 1788209159
-  },
-  {
-   "badge": "255217.png",
-   "description": "Obtain the Ice Beam",
-   "game_id": 534,
-   "game_title": "Metroid: Zero Mission",
-   "points": 5,
-   "title": "The Ice Woman Cometh",
-   "unlocked_at": 1787162612
-  },
-  {
-   "badge": "255216.png",
-   "description": "Obtain the Power Grip",
-   "game_id": 534,
-   "game_title": "Metroid: Zero Mission",
-   "points": 5,
-   "title": "Firmly Grasp It",
-   "unlocked_at": 1787162183
-  },
-  {
-   "badge": "255215.png",
-   "description": "Obtain an Unknown Item",
-   "game_id": 534,
-   "game_title": "Metroid: Zero Mission",
-   "points": 5,
-   "title": "Not Sure What It Is, But I'll Take It",
-   "unlocked_at": 1787161982
-  },
-  {
-   "badge": "255211.png",
-   "description": "Obtain the ability to charge your beam",
-   "game_id": 534,
-   "game_title": "Metroid: Zero Mission",
-   "points": 5,
-   "title": "I'll Have To Charge Ya",
-   "unlocked_at": 1787161146
-  },
-  {
-   "badge": "255213.png",
-   "description": "Obtain the ability to place bombs while morphed",
-   "game_id": 534,
-   "game_title": "Metroid: Zero Mission",
-   "points": 5,
-   "title": "Where's The Kaboom?",
-   "unlocked_at": 1787160508
-  },
-  {
-   "badge": "255214.png",
-   "description": "Download the map data for Brinstar",
-   "game_id": 534,
-   "game_title": "Metroid: Zero Mission",
-   "points": 3,
-   "title": "Brinstar Scanned",
-   "unlocked_at": 1787160328
-  },
-  {
-   "badge": "255212.png",
-   "description": "Increase your Energy capacity",
-   "game_id": 534,
-   "game_title": "Metroid: Zero Mission",
-   "points": 4,
-   "title": "Just What I Needed",
-   "unlocked_at": 1787160243
-  },
-  {
-   "badge": "255210.png",
-   "description": "Obtain Missiles",
-   "game_id": 534,
-   "game_title": "Metroid: Zero Mission",
-   "points": 4,
-   "title": "Wish They Were Magic",
-   "unlocked_at": 1787154278
-  },
-  {
-   "badge": "255209.png",
-   "description": "Upgrade the length of your beam",
-   "game_id": 534,
-   "game_title": "Metroid: Zero Mission",
-   "points": 3,
-   "title": "Extend Our Reach To The Stars Above",
-   "unlocked_at": 1787153295
-  },
-  {
-   "badge": "255208.png",
-   "description": "Obtain the Morph Ball ability",
-   "game_id": 534,
-   "game_title": "Metroid: Zero Mission",
-   "points": 3,
-   "title": "Keep On Rollin'",
-   "unlocked_at": 1787153107
-  },
-  {
-   "badge": "420795.png",
-   "description": "Clear 'OUTLAW' (Non-mission)",
-   "game_id": 18157,
-   "game_title": "DJ Max Fever",
-   "points": 1,
-   "title": "OUTLAW Clear",
-   "unlocked_at": 1786995523
-  },
-  {
-   "badge": "420750.png",
-   "description": "Clear 'ON' (Non-mission)",
-   "game_id": 18157,
-   "game_title": "DJ Max Fever",
-   "points": 1,
-   "title": "ON Clear",
-   "unlocked_at": 1786848490
-  },
-  {
-   "badge": "420756.png",
-   "description": "Clear 'Memoirs' (Non-mission)",
-   "game_id": 18157,
-   "game_title": "DJ Max Fever",
-   "points": 2,
-   "title": "Memoirs Clear",
-   "unlocked_at": 1786848302
-  },
-  {
-   "badge": "420792.png",
-   "description": "Clear 'Rock or Die' (Non-mission)",
-   "game_id": 18157,
-   "game_title": "DJ Max Fever",
-   "points": 1,
-   "title": "Rock or Die Clear",
-   "unlocked_at": 1786848122
-  },
-  {
-   "badge": "420782.png",
-   "description": "Clear 'Sunset Rider' (Non-mission)",
-   "game_id": 18157,
-   "game_title": "DJ Max Fever",
-   "points": 1,
-   "title": "Sunset Rider Clear",
-   "unlocked_at": 1786847990
-  },
-  {
-   "badge": "420761.png",
-   "description": "Clear 'Brandnew Days' (Non-mission)",
-   "game_id": 18157,
-   "game_title": "DJ Max Fever",
-   "points": 2,
-   "title": "Brandnew Days Clear",
-   "unlocked_at": 1786847354
-  },
-  {
-   "badge": "420766.png",
-   "description": "Clear 'Fallen Angel' (Non-mission)",
-   "game_id": 18157,
-   "game_title": "DJ Max Fever",
-   "points": 1,
-   "title": "Fallen Angel Clear",
-   "unlocked_at": 1786847173
-  },
-  {
-   "badge": "420790.png",
-   "description": "Clear 'Every Morning' (Non-mission)",
-   "game_id": 18157,
-   "game_title": "DJ Max Fever",
-   "points": 1,
-   "title": "Every Morning Clear",
-   "unlocked_at": 1786847014
-  },
-  {
-   "badge": "420773.png",
-   "description": "Clear 'MILES' (Non-mission)",
-   "game_id": 18157,
-   "game_title": "DJ Max Fever",
-   "points": 1,
-   "title": "MILES Clear",
-   "unlocked_at": 1786846753
   },
   {
    "badge": "438459.png",
@@ -626,14 +455,14 @@
  "stats": {
   "achievements_total_library": 381441,
   "achievements_total_played": 1835,
-  "achievements_unlocked": 37,
+  "achievements_unlocked": 18,
   "games_in_library": 7141,
   "games_mastered": 0,
   "games_played": 20,
   "games_with_achievements": 20,
-  "games_with_unlocks": 9,
-  "percent_played": 2.0,
-  "points_total": 146
+  "games_with_unlocks": 7,
+  "percent_played": 1.0,
+  "points_total": 87
  },
  "warning_unlocks_ignored": 0
 }
